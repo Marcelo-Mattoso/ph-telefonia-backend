@@ -1,0 +1,347 @@
+{
+  "items": [
+    {
+      "id": "ord-34b39bdb-b27c-40d8-9912-53f8f812ca34",
+      "createdAt": "2026-02-16T21:19:30.996Z",
+      "updatedAt": "2026-02-16T21:19:31.390Z",
+      "data": "2026-02-16",
+      "mes": "2026-02",
+      "consultor": "Teste novo online",
+      "cpf": "12345678978",
+      "razaoSocial": "Teste do matuto",
+      "cnpj": "41867362000161",
+      "novoOuBase": "NOVO",
+      "produtoVendendo": "celular",
+      "operadora": "Claro",
+      "portabilidade": false,
+      "numeroPortado": "",
+      "numeroAPortar": "",
+      "statusProcesso": "Em andamento",
+      "planoUtilizado": "Pós fodão",
+      "cnpjValido": true,
+      "validacoes": {
+        "receita": "ok",
+        "estadual": "pending"
+      },
+      "openCnpj": {
+        "cnpj": "41867362000161",
+        "razao_social": "ATRAS DO MURUNDU TEM PRODUCOES ARTISTICAS LTDA",
+        "nome_fantasia": "",
+        "situacao_cadastral": "Ativa",
+        "data_situacao_cadastral": "2021-05-07",
+        "matriz_filial": "Matriz",
+        "data_inicio_atividade": "2021-05-07",
+        "cnae_principal": "5911101",
+        "cnaes_secundarios": [
+          "5911102",
+          "5911199",
+          "5912001",
+          "5912002",
+          "5913800",
+          "8592901",
+          "8592902",
+          "8592903",
+          "8592999",
+          "9001901",
+          "9001902",
+          "9001999"
+        ],
+        "natureza_juridica": "Sociedade Empresária Limitada",
+        "logradouro": "BENTO LISBOA",
+        "numero": "00020",
+        "complemento": "APT 205",
+        "bairro": "CATETE",
+        "cep": "22221011",
+        "uf": "RJ",
+        "municipio": "RIO DE JANEIRO",
+        "email": "",
+        "telefones": [
+          {
+            "ddd": "21",
+            "numero": "24840000",
+            "is_fax": false
+          }
+        ],
+        "capital_social": "10000,00",
+        "porte_empresa": "Microempresa (ME)",
+        "opcao_simples": "S",
+        "data_opcao_simples": "2021-05-07",
+        "opcao_mei": "N",
+        "data_opcao_mei": "0000-00-00",
+        "QSA": [
+          {
+            "nome_socio": "TATIANA PERES MUNIZ",
+            "cnpj_cpf_socio": "***771867**",
+            "qualificacao_socio": "Sócio-Administrador",
+            "data_entrada_sociedade": "2021-05-07",
+            "identificador_socio": "Pessoa Física",
+            "faixa_etaria": "41 a 50 anos"
+          }
+        ]
+      },
+      "cnpjErro": null
+    },
+    {
+      "id": "ord-dbb10adc-6e34-4fc4-8037-89c20e345c85",
+      "createdAt": "2026-02-16T20:55:27.652Z",
+      "updatedAt": "2026-02-16T21:18:05.844Z",
+      "data": "2026-02-16",
+      "mes": "2026-02",
+      "consultor": "Teste marcelo",
+      "cpf": "12345678987",
+      "razaoSocial": "Esqui",
+      "cnpj": "41867362000161",
+      "novoOuBase": "NOVO",
+      "produtoVendendo": "teste",
+      "operadora": "Sol",
+      "portabilidade": true,
+      "numeroPortado": "123456789",
+      "numeroAPortar": "987654321",
+      "statusProcesso": "Em andamento",
+      "planoUtilizado": "só ele sabe",
+      "cnpjValido": true,
+      "validacoes": {
+        "receita": "ok",
+        "estadual": "pending"
+      },
+      "openCnpj": {
+        "cnpj": "41867362000161",
+        "razao_social": "ATRAS DO MURUNDU TEM PRODUCOES ARTISTICAS LTDA",
+        "nome_fantasia": "",
+        "situacao_cadastral": "Ativa",
+        "data_situacao_cadastral": "2021-05-07",
+        "matriz_filial": "Matriz",
+        "data_inicio_atividade": "2021-05-07",
+        "cnae_principal": "5911101",
+        "cnaes_secundarios": [
+          "5911102",
+          "5911199",
+          "5912001",
+          "5912002",
+          "5913800",
+          "8592901",
+          "8592902",
+          "8592903",
+          "8592999",
+          "9001901",
+          "9001902",
+          "9001999"
+        ],
+        "natureza_juridica": "Sociedade Empresária Limitada",
+        "logradouro": "BENTO LISBOA",
+        "numero": "00020",
+        "complemento": "APT 205",
+        "bairro": "CATETE",
+        "cep": "22221011",
+        "uf": "RJ",
+        "municipio": "RIO DE JANEIRO",
+        "email": "",
+        "telefones": [
+          {
+            "ddd": "21",
+            "numero": "24840000",
+            "is_fax": false
+          }
+        ],
+        "capital_social": "10000,00",
+        "porte_empresa": "Microempresa (ME)",
+        "opcao_simples": "S",
+        "data_opcao_simples": "2021-05-07",
+        "opcao_mei": "N",
+        "data_opcao_mei": "0000-00-00",
+        "QSA": [
+          {
+            "nome_socio": "TATIANA PERES MUNIZ",
+            "cnpj_cpf_socio": "***771867**",
+            "qualificacao_socio": "Sócio-Administrador",
+            "data_entrada_sociedade": "2021-05-07",
+            "identificador_socio": "Pessoa Física",
+            "faixa_etaria": "41 a 50 anos"
+          }
+        ]
+      },
+      "cnpjErro": null,
+      "deleted": true,
+      "deletedAt": "2026-02-16T21:18:05.843Z"
+    },
+    {
+      "id": "ord-0302815e-bb82-4f89-9f3f-4680390491f0",
+      "createdAt": "2026-02-16T20:41:42.548Z",
+      "updatedAt": "2026-02-16T20:54:16.675Z",
+      "data": "2026-02-16",
+      "mes": "2026-02",
+      "consultor": "eu",
+      "cpf": "12345678909",
+      "razaoSocial": "dadas d as das das da",
+      "cnpj": "12345678909876",
+      "novoOuBase": "NOVO",
+      "produtoVendendo": "dasdasd",
+      "operadora": "asdasdasd",
+      "portabilidade": true,
+      "numeroPortado": "2124214341",
+      "numeroAPortar": "1242342341",
+      "statusProcesso": "fdsfsf",
+      "planoUtilizado": "sfsfsf",
+      "cnpjValido": false,
+      "validacoes": {
+        "receita": "problem",
+        "estadual": "pending"
+      },
+      "openCnpj": null,
+      "cnpjErro": {
+        "status": 404,
+        "message": "OpenCNPJ retornou 404"
+      },
+      "deleted": true,
+      "deletedAt": "2026-02-16T20:54:16.675Z"
+    },
+    {
+      "id": "ord-ccb83612-65fb-4fe9-8052-31c42b7a70c4",
+      "createdAt": "2026-02-16T19:46:54.186Z",
+      "updatedAt": "2026-02-16T19:56:07.437Z",
+      "data": "2026-02-16",
+      "mes": "2026-02",
+      "consultor": "Marcelo Atualizado",
+      "cpf": "",
+      "razaoSocial": "Qualquer",
+      "cnpj": "41867362000161",
+      "novoOuBase": "",
+      "produtoVendendo": "",
+      "operadora": "",
+      "portabilidade": true,
+      "numeroPortado": "",
+      "numeroAPortar": "",
+      "statusProcesso": "Em análise",
+      "planoUtilizado": "Plano 500MB",
+      "cnpjValido": true,
+      "validacoes": {
+        "receita": "ok",
+        "estadual": "pending"
+      },
+      "openCnpj": {
+        "cnpj": "41867362000161",
+        "razao_social": "ATRAS DO MURUNDU TEM PRODUCOES ARTISTICAS LTDA",
+        "nome_fantasia": "",
+        "situacao_cadastral": "Ativa",
+        "data_situacao_cadastral": "2021-05-07",
+        "matriz_filial": "Matriz",
+        "data_inicio_atividade": "2021-05-07",
+        "cnae_principal": "5911101",
+        "cnaes_secundarios": [
+          "5911102",
+          "5911199",
+          "5912001",
+          "5912002",
+          "5913800",
+          "8592901",
+          "8592902",
+          "8592903",
+          "8592999",
+          "9001901",
+          "9001902",
+          "9001999"
+        ],
+        "natureza_juridica": "Sociedade Empresária Limitada",
+        "logradouro": "BENTO LISBOA",
+        "numero": "00020",
+        "complemento": "APT 205",
+        "bairro": "CATETE",
+        "cep": "22221011",
+        "uf": "RJ",
+        "municipio": "RIO DE JANEIRO",
+        "email": "",
+        "telefones": [
+          {
+            "ddd": "21",
+            "numero": "24840000",
+            "is_fax": false
+          }
+        ],
+        "capital_social": "10000,00",
+        "porte_empresa": "Microempresa (ME)",
+        "opcao_simples": "S",
+        "data_opcao_simples": "2021-05-07",
+        "opcao_mei": "N",
+        "data_opcao_mei": "0000-00-00",
+        "QSA": [
+          {
+            "nome_socio": "TATIANA PERES MUNIZ",
+            "cnpj_cpf_socio": "***771867**",
+            "qualificacao_socio": "Sócio-Administrador",
+            "data_entrada_sociedade": "2021-05-07",
+            "identificador_socio": "Pessoa Física",
+            "faixa_etaria": "41 a 50 anos"
+          }
+        ]
+      },
+      "cnpjErro": null,
+      "deleted": true,
+      "deletedAt": "2026-02-16T19:56:07.436Z"
+    },
+    {
+      "id": "ord-b3644b05-4198-4c2b-9446-971efecefae3",
+      "createdAt": "2026-02-16T19:45:53.396Z",
+      "updatedAt": "2026-02-16T20:54:18.411Z",
+      "data": "2026-02-16",
+      "mes": "2026-02",
+      "consultor": "aaaaaaa",
+      "cpf": "",
+      "razaoSocial": "Qualquer",
+      "cnpj": "41867362000161",
+      "novoOuBase": "",
+      "produtoVendendo": "",
+      "operadora": "",
+      "portabilidade": true,
+      "numeroPortado": "1234234112",
+      "numeroAPortar": "12342341",
+      "statusProcesso": "Pendente",
+      "planoUtilizado": "",
+      "cnpjValido": false,
+      "validacoes": {
+        "receita": "problem",
+        "estadual": "pending"
+      },
+      "openCnpj": null,
+      "cnpjErro": {
+        "status": 500,
+        "message": "Erro ao consultar OpenCNPJ"
+      },
+      "isDeleted": false,
+      "receita": "problem",
+      "estadual": "pending",
+      "deleted": true,
+      "deletedAt": "2026-02-16T20:54:18.411Z"
+    },
+    {
+      "id": "ord-b2bf1965-f651-4487-a40c-4e7f50bde9ae",
+      "createdAt": "2026-02-16T19:44:08.019Z",
+      "updatedAt": "2026-02-16T20:48:25.357Z",
+      "data": "2026-02-16",
+      "mes": "2026-02",
+      "consultor": "teste",
+      "cpf": "",
+      "razaoSocial": "Qualquer",
+      "cnpj": "41867362000161",
+      "novoOuBase": "",
+      "produtoVendendo": "",
+      "operadora": "",
+      "portabilidade": true,
+      "numeroPortado": "",
+      "numeroAPortar": "",
+      "statusProcesso": "Pendente",
+      "planoUtilizado": "",
+      "cnpjValido": false,
+      "validacoes": {
+        "receita": "problem",
+        "estadual": "pending"
+      },
+      "openCnpj": null,
+      "cnpjErro": {
+        "status": 404,
+        "message": "OpenCNPJ retornou 404"
+      },
+      "deleted": true,
+      "deletedAt": "2026-02-16T20:48:25.357Z"
+    }
+  ]
+}
